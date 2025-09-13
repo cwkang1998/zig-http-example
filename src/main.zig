@@ -2,9 +2,7 @@ const std = @import("std");
 const zig_http = @import("zig_http");
 
 pub fn main() !void {
-    // Prints to stderr, ignoring potential errors.
-    std.debug.print("All your {s} are belong to us.\n", .{"codebase"});
-    try zig_http.bufferedPrint();
+    std.debug.print("Running server...\n", .{});
 }
 
 test "simple test" {
